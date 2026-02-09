@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Trying</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <p id="confess"></p>
+  <button id="btn" style="display:none;">Say it anyway</button>
+</div>
+
+<script>
+const c = document.getElementById("confess");
+const btn = document.getElementById("btn");
+
+const lines = [
+  "I think I might—",
+  "No. Abort.",
+  "This is embarrassing.",
+  "You’re distracting me again.",
+  "I love y—",
+  "STOP typing.",
+  "Why am I like this."
+];
+
+let index = 0;
+
+function cycleText() {
+  c.innerText = lines[index];
+  index = (index + 1) % lines.length;
+}
+
+const interval = setInterval(cycleText, 700);
+
+setTimeout(() => {
+  clearInterval(interval);
+  c.innerText = "Okay. Just… say it.";
+  btn.style.display = "inline-block";
+}, 5000);
+
+btn.onclick = () => location.href = "page4.html";
+</script>
+
+</body>
+</html>

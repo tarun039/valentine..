@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cat Multiplier</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.cat {
+  width: 160px;
+  margin: 8px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>🐱 x ∞</h1>
+  <p>This page is never the same twice.</p>
+  <div id="cats"></div>
+
+  <button onclick="location.href='page8.html'">More.</button>
+</div>
+
+<script>
+const cats = [
+  "https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif",
+  "https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif",
+  "https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif",
+  "https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif",
+  "https://media.giphy.com/media/yFQ0ywscgobJK/giphy.gif",
+  "https://media.giphy.com/media/12HZukMBlutpoQ/giphy.gif",
+  "https://media.giphy.com/media/8vQSQ3cNXuDGo/giphy.gif"
+];
+
+const wrap = document.getElementById("cats");
+
+for (let i = 0; i < 6; i++) {
+  const img = document.createElement("img");
+  img.src = cats[Math.floor(Math.random() * cats.length)];
+  img.className = "cat";
+  wrap.appendChild(img);
+}
+</script>
+
+</body>
+</html>

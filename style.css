@@ -1,0 +1,52 @@
+* {
+  font-family: "Comic Sans MS", cursive;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffeef5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: background 1s;
+}
+
+.container {
+  max-width: 520px;
+  padding: 40px;
+}
+
+p, h1 {
+  color: #5f2b3c;
+}
+
+button {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 30px;
+  background: #ff5d8f;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.glitch {
+  animation: glitch 0.2s infinite alternate;
+}
+
+@keyframes glitch {
+  from { transform: translateX(-2px); }
+  to { transform: translateX(2px); }
+}
+
+.fade {
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}

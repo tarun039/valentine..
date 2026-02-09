@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cat Spawn</title>
+<link rel="stylesheet" href="style.css">
+<style>
+img {
+  width: 120px;
+  position: absolute;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>🐱 OVERLOAD</h1>
+  <p>The cats are multiplying.</p>
+  <button onclick="location.href='page9.html'">HELP</button>
+</div>
+
+<script>
+const cats = [
+  "https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif",
+  "https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif",
+  "https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif",
+  "https://media.giphy.com/media/yFQ0ywscgobJK/giphy.gif"
+  
+];
+
+setInterval(() => {
+  const img = document.createElement("img");
+  img.src = cats[Math.floor(Math.random() * cats.length)];
+  img.style.top = Math.random() * window.innerHeight + "px";
+  img.style.left = Math.random() * window.innerWidth + "px";
+  document.body.appendChild(img);
+}, 700);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>One Last Thing 💖</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.cat {
+  width: 260px;
+  border-radius: 20px;
+  margin: 20px 0;
+}
+
+.buttons button {
+  margin: 10px;
+}
+
+#no {
+  position: absolute;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>🐱💌</h1>
+
+  <img
+    class="cat"
+    src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif"
+    alt="cute cat"
+  >
+
+  <h2>Okay but seriously now.</h2>
+  <h1>Will you be my Valentine?</h1>
+
+  <div class="buttons" style="position:relative; height:100px;">
+    <button id="yes">YES 💖</button>
+    <button id="no">no 😐</button>
+  </div>
+
+  <audio id="music" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  </audio>
+</div>
+
+<script>
+const no = document.getElementById("no");
+const yes = document.getElementById("yes");
+const music = document.getElementById("music");
+
+let moves = 0;
+
+no.addEventListener("mouseover", () => {
+  if (moves < 4) {
+    no.style.left = Math.random() * 200 + "px";
+    no.style.top = Math.random() * 60 + "px";
+    no.innerText = ["wait", "hey", "stop", "ok rude"][moves];
+    moves++;
+  } else {
+    no.innerText = "fine 😔";
+  }
+});
+
+yes.onclick = () => {
+  music.play();
+  document.body.innerHTML = `
+    <div class="container">
+      <h1>💖 YAY 💖</h1>
+      <p>I knew it.</p>
+      <p>Happy Valentine’s Day 🐱</p>
+      <p>Menu Tu Chandiye kudiyeeeeee</p>
+    </div>
+  `;
+  location.href = "page7.html";
+
+};
+</script>
+
+</body>
+</html>

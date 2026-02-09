@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Brain Melt</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1 id="meme"></h1>
+  <img id="cat" width="200">
+  <button onclick="location.href='page10.html'">SURRENDER</button>
+</div>
+
+<script>
+const captions = [
+  "why is this happening",
+  "this escalated quickly",
+  "i regret everything",
+  "too many cats",
+  "not enough brain",
+  "send help",
+  "okay but this is cute"
+];
+
+const cats = [
+    
+  "https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif",
+  "https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif",
+  "https://media.giphy.com/media/12HZukMBlutpoQ/giphy.gif"
+];
+
+setInterval(() => {
+  document.getElementById("meme").innerText =
+    captions[Math.floor(Math.random() * captions.length)];
+  document.getElementById("cat").src =
+    cats[Math.floor(Math.random() * cats.length)];
+}, 1200);
+</script>
+
+</body>
+</html>

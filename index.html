@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hello</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <p id="t1">Hi.</p>
+  <p id="t2"></p>
+</div>
+
+<script src="script.js"></script>
+<script>
+document.body.onclick = () => {
+  document.getElementById("t2").innerText =
+    "This was supposed to be a Gugu GaGa Page.";
+  setTimeout(() => location.href="page2.html", 2000);
+};
+</script>
+
+</body>
+</html>

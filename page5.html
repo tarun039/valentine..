@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>…</title>
+<link rel="stylesheet" href="style.css">
+<style>
+#final {
+  white-space: pre-line;
+  min-height: 160px;
+}
+
+button {
+  margin-top: 30px;
+  background: #ff5d8f;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <p id="final"></p>
+  <button id="stay">Stay</button>
+
+</div>
+
+<script>
+const f = document.getElementById("final");
+const stayBtn = document.getElementById("stay");
+
+const lines = [
+  "Okay.",
+  "Let me try this again.",
+  "",
+  "I keep joking because I'm scared.",
+  "I keep glitching because this matters.",
+  "",
+  "If I’m honest—",
+  "I don’t need fireworks.",
+  "I just want you here.", 
+
+
+  "Mera Rashmalaiiiiiiii",
+  "Maa ka Bosdraa AGGGGGGG"
+];
+
+let i = 0;
+
+
+function writeLine() {
+  if (i < lines.length) {
+    f.innerText += lines[i] + "\n";
+    i++;
+    setTimeout(writeLine, 900);
+  } else {
+    stayBtn.style.display = "inline-block";
+  }
+}
+
+writeLine();
+
+stayBtn.onclick = () => {
+  location.href = "page6.html"; // ✅ CORRECT LINK
+};
+</script>
+
+
+</body>
+</html>

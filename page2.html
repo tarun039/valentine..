@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Focus?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <p id="text">I had something important to say… pp poo poo</p>
+</div>
+
+<script>
+let advanced = false;
+
+function goNext() {
+  if (!advanced) {
+    advanced = true;
+    location.href = "page3.html";
+  }
+}
+
+setTimeout(goNext, 3500);
+
+document.addEventListener("mousemove", () => {
+  document.getElementById("text").innerText =
+    "Please stop moving your mouse.\n(It’s tingling and distracting  me.)";
+});
+</script>
+
+</body>
+</html>

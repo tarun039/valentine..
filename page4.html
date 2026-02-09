@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Unstable</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container glitch">
+  <p id="panic"></p>
+
+  <button onclick="location.href='page5.html'">
+    Just be honest
+  </button>
+</div>
+
+<script>
+const p = document.getElementById("panic");
+
+const thoughts = [
+  "This is fine.",
+  "This is absolutely not fine.",
+  "I am calm.",
+  "I am vibrating.",
+  "Why do you exist like that.",
+  "I was not built for emotions.", 
+  "Bole Churiya, Bole Kangana"
+];
+
+let i = 0;
+setInterval(() => {
+  p.innerText = thoughts[i % thoughts.length];
+  i++;
+}, 700);
+</script>
+
+</body>
+</html>
